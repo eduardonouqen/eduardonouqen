@@ -50,12 +50,10 @@ I love design and web development.
 
 ### ⚙️ &nbsp;GitHub Analytics
 
-<div align="center" style="display: flex; justify-content: center; flex-wrap: wrap;">
-  <a href="https://github.com/eduardonouqen">
-    <img height="160em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=eduardonouqen&show_icons=true&theme=algolia&include_all_commits=true&count_private=true"/>
-    <img height="160em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=eduardonouqen&layout=compact&langs_count=8&theme=algolia&include_all_commits=true&count_private=true"/>
-  </a>
-</div>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=eduardonouqen&show_icons=true&theme=tokyonight&locale=pt-br&include_all_commits=true&count_private=true" alt="Estatísticas do GitHub" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=eduardonouqen&layout=compact&theme=tokyonight&locale=pt-br" alt="Linguagens mais usadas" height="165" />
+</p>
 
 <div align="center">
 See you next time!
